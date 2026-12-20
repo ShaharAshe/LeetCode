@@ -7,7 +7,7 @@
 
 class Solution {
 public:
-    // Solution(int bad) : m_bad(bad) {}
+    Solution(int bad) : m_bad(bad) {}
     int firstBadVersion(int n) {
         size_t top = n,
                base = 1,
@@ -24,14 +24,14 @@ public:
         }
         return base;
     }
-// private:
-// bool isBadVersion(int mid) {
-//     if(this->m_bad<=mid)
-//         return true;
-//     return false;
-//     }
+private:
+bool isBadVersion(int mid) {
+    if(this->m_bad<=mid)
+        return true;
+    return false;
+    }
 
-//     int m_bad;
+    int m_bad;
 };
 
 
